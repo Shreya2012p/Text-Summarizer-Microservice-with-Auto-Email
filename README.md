@@ -1,4 +1,4 @@
-# Briefly — Text Summarizer Microservice with Auto-Email
+ Text Summarizer Microservice with Auto-Email
 
 A full-stack AI text summarization application that turns long text into a concise summary and can optionally email the result to a recipient. It combines a React + Vite frontend, a FastAPI backend, a separate AI summarization microservice, Ollama running a local LLM, and n8n automation for email delivery.
 
