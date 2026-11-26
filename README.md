@@ -342,6 +342,7 @@ Then submit text and a valid recipient email in the UI. The summary should displ
 - **Agent / Tool Pattern:** A narrowly scoped agent delegates to a summarization tool; it is not an autonomous multi-agent system.
 - **Workflow Automation:** n8n webhook and SMTP email node.
 - **Frontend Development:** React components, Vite development server, API proxy, and responsive styling.
+<img width="880" height="322" alt="image" src="https://github.com/user-attachments/assets/4c8376bb-b432-4ce0-83da-2ba60dba173d" />
 
 ## Limitations and Future Improvements
 
